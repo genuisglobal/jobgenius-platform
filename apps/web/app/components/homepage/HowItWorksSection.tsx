@@ -17,6 +17,29 @@ export default function HowItWorksSection() {
             runs your campaign while our AI keeps surfacing role-matched opportunities.
           </p>
 
+          <figure className="mx-auto mb-16 max-w-3xl">
+            <figcaption id="jobgenius-explainer-title" className="mb-3 text-center font-semibold text-gray-900">
+              Watch how JobGenius works
+            </figcaption>
+            <video
+              aria-labelledby="jobgenius-explainer-title"
+              className="block aspect-video w-full rounded-2xl bg-gray-950 shadow-lg"
+              controls
+              playsInline
+              preload="none"
+              poster="/jobgenius-explainer-dec-2026.jpg"
+            >
+              <source src="/jobgenius-explainer-dec-2026.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="/jobgenius-explainer-dec-2026.vtt"
+                srcLang="en"
+                label="English"
+              />
+              <a href="/jobgenius-explainer-dec-2026.mp4">Download the JobGenius explainer</a>
+            </video>
+          </figure>
+
           <div className="relative grid md:grid-cols-3 gap-10">
             {/* Connecting line (desktop) */}
             <div className="absolute top-7 left-[calc(16.67%+1.75rem)] right-[calc(16.67%+1.75rem)] h-0.5 bg-gradient-to-r from-violet-200 via-violet-300 to-violet-200 hidden md:block" />
